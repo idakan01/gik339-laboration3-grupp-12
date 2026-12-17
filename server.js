@@ -46,7 +46,7 @@ server.use(express.json());
 // Startar servern och får den att lyssna på den port som finns i variabeln PORT.
 server.listen(PORT, () => {
   // Skriver ut ett meddelande i terminalen så att vi ser att servern är igång.
-  console.log(`Server running on htts://localhost:${PORT}`);
+  console.log(`Server running on http://localhost:${PORT}`);
 })
 
 /* ** Uppgift 2:
